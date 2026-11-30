@@ -1,4 +1,4 @@
-# Muse Boot
+# Muse Boot: A 10-Second Mascot That Says Hello Before Muse Opens
 
 A native macOS boot animation for Muse. When you log in — or every time you open Muse — a little cream-colored mascot pops up in its own window, says "Hello, I'm Muse.", and fades away as Muse itself takes focus.
 
